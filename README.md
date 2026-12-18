@@ -179,6 +179,16 @@ This permanently deletes Terraform-managed infrastructure resources. Back up any
 - Nginx installation using user_data
 - AWS Systems Manager connectivity
 - Terraform state and outputs
+## AI-Assisted Development
+
+ChatGPT was used as an AI development assistant during this project.
+
+- Understood AWS and Terraform concepts.
+- Troubleshot Terraform configuration errors.
+- Learned IAM roles and security configurations.
+- Reviewed infrastructure deployment steps.
+- Improved project documentation.
+
 
 ## Author
 
