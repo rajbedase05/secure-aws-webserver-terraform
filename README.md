@@ -266,7 +266,20 @@ ChatGPT was used as an AI development assistant during this project.
 - Improved project documentation and technical explanations.
 
 **Note:** Infrastructure provisioning, Terraform execution, and AWS resource verification were performed by the developer. AI was used as a learning, troubleshooting, and development assistant.
+## Deployment Status
 
+The infrastructure was successfully deployed and tested on AWS.
+
+- EC2 instance launched successfully.
+- Nginx web server verified as active.
+- AWS Systems Manager connectivity tested.
+- Website accessed successfully through the EC2 public IP.
+
+After successful testing, AWS resources were destroyed
+to avoid unnecessary cloud charges.
+
+The complete Terraform source code and documentation
+are available in this repository.
 ## Author
 
 **Rajwardhan Bedase**
